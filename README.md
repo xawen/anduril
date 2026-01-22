@@ -1,3 +1,9 @@
+# Changes from upstream
+
+This is a fork of the main Anduril repository with my customizations.  These include:
+
+  - 3H strobe modes re-enabled in simple mode (unsafe)
+
 # Anduril Flashlight Firmware + FSM Flashlight UI Toolkit
 
 Anduril is a user interface for flashlights.  It is written with FSM, a UI
