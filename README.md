@@ -1,3 +1,11 @@
+# Changes from upstream
+
+This is a fork of the main Anduril repository with my customizations.  These include:
+
+  - 3H strobe modes re-enabled in simple mode (unsafe)
+  - Lume X1 - Set floor, ceiling and step to the same for standard and simple ui
+  - D3AA - Set floor, ceiling and step to the same for standard and simple ui
+
 # Anduril Flashlight Firmware + FSM Flashlight UI Toolkit
 
 Anduril is a user interface for flashlights.  It is written with FSM, a UI
