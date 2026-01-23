@@ -56,9 +56,9 @@
 #define RAMP_DISCRETE_STEPS  7
 
 // 10 [40] 70 100 130
-#define SIMPLE_UI_FLOOR      10
+#define SIMPLE_UI_FLOOR      1
 #define SIMPLE_UI_CEIL       130
-#define SIMPLE_UI_STEPS      5
+#define SIMPLE_UI_STEPS      7
 
 // don't blink mid-ramp
 #ifdef BLINK_AT_RAMP_MIDDLE
